@@ -1,12 +1,14 @@
 const App =() =>{
-  const SayHello =() =>{
-    alert("Hello! this is my 1st even program");
+  const SayHello =(message) =>{
+    alert(message);
   }
 
   return(
     <>
     <h1>Event session</h1>
-    <button onClick={SayHello}>Click Me!</button>
+    <button onClick={()=>SayHello("hi")}>Click Me!</button>
+    <button onClick={() => SayHello("Hello")}>Hello</button>
+    <button onClick={()=> SayHello("i said hello")}>click me</button>
     </>
   );
 };
