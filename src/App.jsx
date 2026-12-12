@@ -1,16 +1,14 @@
-const App =() =>{
-  const SayHello =() =>{
-    alert("what");
+const App = () =>{
+  const showMessage =(message) =>{
+    alert("message");
   }
-
-  return(
+   return(
     <>
-    <h1>Event session</h1>
-    <button onClick={SayHello}>Click Me!</button>
-    <button onClick={SayHello}>clike here</button>
+    <h1>This is welcome page </h1>
+    <button onClick={()=>alert("HELLO")}>click here!</button>
+    <button onClick={()=>alert("How Are You Doing? Good")}>Click Here!</button>
+    <button onClick={()=>alert("Congratulations you been selected to our company")}>CLICK HERE!</button>
     </>
-  );
-};
+   )
+  };
 export default App;
-
-
