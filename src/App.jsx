@@ -1,10 +1,10 @@
-const App = () =>{
-  const isLoggeedIn = false;
-  return(
-    <>
-    <h1>welcome to city</h1>
-    <p>Hello there !{isLoggeedIn? "Welcome!": "please Welcome"}</p>
-    </>
-  )
-  };
+const App = ()=>{
+  const isLoggedIn = false;
+    return(
+     <>
+     <h1>google</h1>
+     {isLoggedIn && "welcome back"}
+     </>
+    );
+};
 export default App;
