@@ -1,17 +1,14 @@
+import Counter from "./components/Counter";
+
 const App = () => {
-  const isLoggedIn = true;
+ const isStudent = true;
+ return(
+  <>
+  <h1>Hooks</h1>
+  <Counter />
+  </>
+ );
 
-  return (
-    <>
-      <h1>Google</h1>
-
-      {isLoggedIn ? "Welcome Back!" : "Please Login"}
-
-      <button onClick={() => alert("Login button clicked!")}>
-        Login
-      </button>
-    </>
-  );
 };
 
 export default App;
