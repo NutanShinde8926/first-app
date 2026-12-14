@@ -6,6 +6,7 @@ const Counter = () =>{
         <>
         <h1>Counter:{count}</h1>
         <button onClick={()=>setCount(count+1)}>increment</button>
+        <button onClick={()=>setCount(count-1)}>decrement</button>
         </>
     );
 };
