@@ -1,6 +1,7 @@
 import ChangeName from "./components/ChangeName";
 import Counter from "./components/Counter";
 import Employee from "./components/Employee";
+import EmployeeData from "./components/EmployeeData";
 
 const App = () => {
  return(
@@ -9,6 +10,7 @@ const App = () => {
   <Counter />
   <ChangeName />
   <Employee />
+  <EmployeeData />
   </>
  );
 
