@@ -11,7 +11,8 @@ const Employee =()=>{
         setEmp(data=>{
             return{
             ...data,
-            salary:90000
+            salary:90000,
+            name:"riu"
             };
         });
     }
