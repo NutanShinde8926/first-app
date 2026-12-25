@@ -4,6 +4,8 @@ import Counter from "./components/Counter";
 import Employee from "./components/Employee";
 import EmployeeData from "./components/EmployeeData";
 import Fruits from "./components/Fruits";
+import Students from "./components/Students";
+import Students1 from "./components/Students1";
 
 const App = () => {
  return(
@@ -15,9 +17,14 @@ const App = () => {
   <EmployeeData />
   <AddElement />
   <Fruits />
+  <Students />
+  <Students1
+  name = "Rahul"
+  age =  {23}
+  course = "React"
+ />
   </>
  );
-
 };
 
 export default App;
