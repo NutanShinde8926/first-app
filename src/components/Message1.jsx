@@ -1,8 +1,11 @@
 const Message1 = () =>{
+    const Showmessage =()=>{
+        alert("hello there ")
+    };
     return(
         <>
         <h1>hello there ! click the below button</h1>
-        <button onClick={()=>alert("hello there!")}>click!</button>    
+        <button onClick={Showmessage}>click!</button>    
         </>
     );
 };
