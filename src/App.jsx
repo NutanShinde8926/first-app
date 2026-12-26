@@ -1,6 +1,8 @@
 import AddElement from "./components/AddElement";
 import ChangeName from "./components/ChangeName";
+import ChangeName1 from "./components/ChangeName1";
 import Counter from "./components/Counter";
+import CounterDay1 from "./components/CounterDay1";
 import Employee from "./components/Employee";
 import EmployeeData from "./components/EmployeeData";
 import Fruits from "./components/Fruits";
@@ -13,6 +15,8 @@ const App = () => {
  return(
   <>
   <h1>Hooks</h1>
+  <ChangeName1 />
+  <CounterDay1 />
   <Message1 />
   <LoginStatus />
   <Counter />
