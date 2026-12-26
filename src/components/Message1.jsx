@@ -4,7 +4,7 @@ const Message1 = () =>{
     };
     return(
         <>
-        <h1>hello there ! click the below button</h1>
+        <h6>hello there ! click the below button</h6>
         <button onClick={Showmessage}>click!</button>    
         </>
     );
