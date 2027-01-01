@@ -9,7 +9,7 @@ const AddElement = () => {
 
   return (
     <>
-      <h2>My Fruits</h2>
+      <h2>My Fruits list</h2>
 
       {fruits.map((fruit, index) => (
         <p key={index}>{fruit}</p>
