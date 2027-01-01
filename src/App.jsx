@@ -12,6 +12,7 @@ import Message1 from "./components/Message1";
 import MobileDetails from "./components/MobileDetails";
 import ProductQuantity from "./components/ProductQuantity";
 import StudentInfo from "./components/StudentInfo";
+import StudentMarks from "./components/StudentMarks";
 import Students from "./components/Students";
 import Students1 from "./components/Students1";
 import FocusInput from "./useRef/FocusInput";
@@ -20,6 +21,7 @@ const App = () => {
  return(
   <>
   <GreenTheme />
+  <StudentMarks />
   <h1>Hooks</h1>
   <ProductQuantity />
   <MobileDetails />
