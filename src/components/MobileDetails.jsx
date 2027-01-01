@@ -15,6 +15,7 @@ const MobileDetails =()=>{
     return(
         <>
         <h1>Mobile Details</h1>
+        <p>this is details</p>
         </>
     );
 };
