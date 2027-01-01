@@ -9,6 +9,7 @@ import Fruits from "./components/Fruits";
 import LoginStatus from "./components/LoginStatus";
 import Message1 from "./components/Message1";
 import MobileDetails from "./components/MobileDetails";
+import ProductQuantity from "./components/ProductQuantity";
 import StudentInfo from "./components/StudentInfo";
 import Students from "./components/Students";
 import Students1 from "./components/Students1";
@@ -18,6 +19,7 @@ const App = () => {
  return(
   <>
   <h1>Hooks</h1>
+  <ProductQuantity />
   <MobileDetails />
   <StudentInfo />
   <FocusInput />
