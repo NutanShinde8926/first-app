@@ -5,6 +5,7 @@ const CounterDay1 =()=>{
     return(
         <>
         <h1>Counter: {count}</h1>
+        <p>Start counter</p>
         <button style={{backgroundColor:"greenyellow"}} onClick={()=>setCount(count+1)}>Increment</button>
         <br />
         <br />
