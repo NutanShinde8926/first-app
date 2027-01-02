@@ -11,6 +11,7 @@ import GreenTheme from "./components/GreenTheme";
 import LoginStatus from "./components/LoginStatus";
 import Message1 from "./components/Message1";
 import MobileDetails from "./components/MobileDetails";
+import ProductDetails from "./components/ProductDetails";
 import ProductQuantity from "./components/ProductQuantity";
 import StudentInfo from "./components/StudentInfo";
 import StudentMarks from "./components/StudentMarks";
@@ -22,6 +23,7 @@ const App = () => {
  return(
   <>
    <h1>Hooks</h1>
+   <ProductDetails />
   <GreenTheme />
   <EmployeeDetails />
    <MobileDetails />
