@@ -5,6 +5,7 @@ import Counter from "./components/Counter";
 import CounterDay1 from "./components/CounterDay1";
 import Employee from "./components/Employee";
 import EmployeeData from "./components/EmployeeData";
+import EmployeeDetails from "./components/EmployeeDetails";
 import Fruits from "./components/Fruits";
 import GreenTheme from "./components/GreenTheme";
 import LoginStatus from "./components/LoginStatus";
@@ -20,10 +21,11 @@ import FocusInput from "./useRef/FocusInput";
 const App = () => {
  return(
   <>
+   <h1>Hooks</h1>
   <GreenTheme />
+  <EmployeeDetails />
    <MobileDetails />
   <StudentMarks />
-  <h1>Hooks</h1>
   <ProductQuantity />
   <StudentInfo />
   <FocusInput />
