@@ -21,10 +21,10 @@ const App = () => {
  return(
   <>
   <GreenTheme />
+   <MobileDetails />
   <StudentMarks />
   <h1>Hooks</h1>
   <ProductQuantity />
-  <MobileDetails />
   <StudentInfo />
   <FocusInput />
   <ChangeName1 />

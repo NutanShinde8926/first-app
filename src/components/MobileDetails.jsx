@@ -8,14 +8,21 @@ const MobileDetails =()=>{
         RAM: "8GB"
     })
 
-    const ChnagePrice=()=>{
-            
-        }
+    const ChangePrice=()=>{
+        setMobile ({
+            ...mobile,
+            Price:27000
+        });
+    }
 
     return(
         <>
         <h1>Mobile Details</h1>
-        <p>this is details</p>
+        <p>Name:{mobile.Name}</p>
+        <p>Price:{mobile.Price}</p>
+        <p>RAM:{mobile.RAM}</p>
+
+        <button onClick={ChangePrice}>Apply Discount</button>
         </>
     );
 };
