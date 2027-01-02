@@ -7,11 +7,12 @@ const[employee, setEmployee] = useState ({
     salary:25000
 });
 
-const updateSalary =()=>({
-    ...setEmployee,
-    salary:30000
-});
-
+const updateSalary =()=>{
+    setEmployee({
+        ...employee,
+        salary:30000
+    })
+}
 return (
     <>
     <h1>Employee datails And Updation</h1>
